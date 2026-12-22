@@ -24,8 +24,8 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
-    "axios": "^1.21.1",
+    "@iobroker/adapter-core": "^3.5.0",
+    "axios": "^1.22.0",
     "mqtt": "^5.17.0"
   },
   "devDependencies": {
