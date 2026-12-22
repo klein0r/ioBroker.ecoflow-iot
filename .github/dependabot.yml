@@ -3,9 +3,9 @@ updates:
   - package-ecosystem: npm
     directory: "/"
     schedule:
-      interval: monthly
-      time: "04:00"
+      interval: cron
       timezone: Europe/Berlin
+      cronjob: "33 2 11 * *"
     open-pull-requests-limit: 20
     assignees:
       - klein0r
@@ -30,9 +30,9 @@ updates:
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: monthly
-      time: "04:00"
+      interval: cron
       timezone: Europe/Berlin
+      cronjob: "33 2 11 * *"
     open-pull-requests-limit: 15
     assignees:
       - klein0r
